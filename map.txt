@@ -1,0 +1,39 @@
+start_hub: start 5 9
+end_hub: goal 2 8
+hub: roof2 6 2 zone=normal
+hub: corridorA 4 3 zone=normal
+hub: tunnelB 2 4 zone=normal
+hub: obstacleX 3 8 zone=blocked
+hub: roof1 3 4 zone=restricted
+hub: stairC 5 5 zone=normal
+hub: junctionD 6 6 zone=normal
+hub: storageE 7 4 zone=restricted
+hub: ventilationF 1 6 zone=normal
+hub: securityG 4 7 zone=blocked
+hub: rooftopH 7 1 zone=normal
+hub: corridorI 2 6 zone=normal
+hub: accessJ 5 2 zone=restricted
+connection: start-roof1
+connection: start-corridorA
+connection: start-stairC
+connection: start-obstacleX
+connection: roof1-roof2
+connection: roof1-obstacleX
+connection: roof1-stairC
+connection: roof2-goal
+connection: roof2-accessJ
+connection: roof2-rooftopH
+connection: corridorA-tunnelB
+connection: corridorA-stairC
+connection: corridorA-storageE
+connection: tunnelB-goal
+connection: tunnelB-corridorI
+connection: obstacleX-goal
+connection: obstacleX-securityG
+connection: stairC-junctionD
+connection: junctionD-securityG
+connection: junctionD-rooftopH
+connection: storageE-accessJ
+connection: accessJ-goal
+connection: corridorI-ventilationF
+connection: ventilationF-goal
